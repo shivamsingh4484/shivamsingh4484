@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Shivam Singh 👋
 
-<!--
-**shivamsingh4484/shivamsingh4484** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Diploma CSE Student | Python & Django Learner | AI Video Creator | Website Builder
 
-Here are some ideas to get you started:
+Main chhoti businesses ke liye websites banata hu, Django se web apps banata hu, aur AI shayari videos banata hu.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+- Python, Django
+- HTML, CSS, JavaScript (learning)
+- MySQL, Git & GitHub
+- WordPress, Video Editing
+
+## Projects
+- **FTM (File Tracking System)** — Django web app: admin/user login, department/employee management, file upload & tracking. Repo: https://github.com/shivamsingh4484/ftm
+
+## Connect
+- LinkedIn: https://www.linkedin.com/in/shivam-singh-092913406/
+- Instagram: https://www.instagram.com/ts_supremeaivideo/
